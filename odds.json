@@ -1,0 +1,864 @@
+{
+ "fetchedAt": "2026-12-26T11:16:23.868Z",
+ "source": "football-data.co.uk fixtures.csv (Bet365, Betfair Sportsbook, BetVictor, Betway, Pinnacle, Sky Bet, Betfair Exchange, Max, Avg) + ESPN/DraftKings",
+ "note": "Pinnacle = aštri rinka; be-vig tikimybė imama iš jos.",
+ "fixtures": [
+  {
+   "id": "401878737",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "kickoff": "2026-12-26T12:30Z",
+   "date": "26/12/2026 12:30",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 2.15,
+     "d": 3.5,
+     "a": 3.25
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 2.2,
+     "d": 3.5,
+     "a": 3.2
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 2.15,
+     "d": 3.4,
+     "a": 3.2
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 2.15,
+     "d": 3.5,
+     "a": 3.25
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 2.15,
+     "d": 3.4,
+     "a": 3.2
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 2.15,
+     "d": 3.4,
+     "a": 3.2
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 2.26,
+     "d": 3.55,
+     "a": 3.55
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 2.24,
+     "d": 3.5,
+     "a": 3.25
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 2.16,
+     "d": 3.45,
+     "a": 3.2
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 2.05,
+     "d": 3.55,
+     "a": 3.6
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.91,
+     "under": 1.91
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.91,
+     "under": 1.95
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.82,
+     "under": 1.91
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.94,
+     "under": 2.02
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "over": 1.7692307692307692,
+     "under": 2.05
+    }
+   ]
+  },
+  {
+   "id": "401879197",
+   "home": "Everton",
+   "away": "Sunderland",
+   "kickoff": "2026-12-26T15:00Z",
+   "date": "26/12/2026 15:00",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 1.85,
+     "d": 3.5,
+     "a": 4.33
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 1.9,
+     "d": 3.4,
+     "a": 4.33
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 1.83,
+     "d": 3.4,
+     "a": 4.2
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 1.85,
+     "d": 3.5,
+     "a": 4.33
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 1.85,
+     "d": 3.4,
+     "a": 4.33
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 1.85,
+     "d": 3.3,
+     "a": 4.33
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 1.93,
+     "d": 3.6,
+     "a": 4.8
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 1.9,
+     "d": 3.55,
+     "a": 4.6
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 1.85,
+     "d": 3.43,
+     "a": 4.3
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 1.9523809523809523,
+     "d": 3.4,
+     "a": 4.2
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 2.1,
+     "under": 1.73
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 2.1,
+     "under": 1.73
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 2.08,
+     "under": 1.69
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 2.24,
+     "under": 1.78
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "over": 2.1,
+     "under": 1.7407407407407407
+    }
+   ]
+  },
+  {
+   "id": "401878734",
+   "home": "Fulham",
+   "away": "Brighton & Hove Albion",
+   "kickoff": "2026-12-26T15:00Z",
+   "date": "26/12/2026 15:00",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 3.9,
+     "d": 3.7,
+     "a": 1.91
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 3.75,
+     "d": 3.75,
+     "a": 1.9
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 3.8,
+     "d": 3.6,
+     "a": 1.87
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 3.9,
+     "d": 3.6,
+     "a": 1.9
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 4,
+     "d": 3.6,
+     "a": 1.85
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 4,
+     "d": 3.6,
+     "a": 1.83
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 4.3,
+     "d": 3.85,
+     "a": 1.93
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 4,
+     "d": 3.75,
+     "a": 1.93
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 3.88,
+     "d": 3.62,
+     "a": 1.88
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 4.3,
+     "d": 3.75,
+     "a": 1.8333333333333335
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.8,
+     "under": 2
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.8,
+     "under": 2.02
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.76,
+     "under": 1.99
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.89,
+     "under": 2.08
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "over": 1.8,
+     "under": 2
+    }
+   ]
+  },
+  {
+   "id": "401879196",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "kickoff": "2026-12-26T15:00Z",
+   "date": "26/12/2026 15:00",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 4.75,
+     "d": 4.1,
+     "a": 1.65
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 4.6,
+     "d": 4,
+     "a": 1.7
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 4.5,
+     "d": 4,
+     "a": 1.67
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 4.4,
+     "d": 4.2,
+     "a": 1.7
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 4.5,
+     "d": 4,
+     "a": 1.67
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 4.5,
+     "d": 4,
+     "a": 1.67
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 5,
+     "d": 4.4,
+     "a": 1.73
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 4.75,
+     "d": 4.25,
+     "a": 1.72
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 4.47,
+     "d": 4.08,
+     "a": 1.68
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 4.6,
+     "d": 4.1,
+     "a": 1.6896551724137931
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.62,
+     "under": 2.3
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.62,
+     "under": 2.3
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.58,
+     "under": 2.27
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.66,
+     "under": 2.48
+    }
+   ]
+  },
+  {
+   "id": "401878731",
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "kickoff": "2026-12-26T15:00Z",
+   "date": "26/12/2026 15:00",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 2.25,
+     "d": 3.6,
+     "a": 3
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 2.25,
+     "d": 3.5,
+     "a": 3.1
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 2.2,
+     "d": 3.5,
+     "a": 3
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 2.2,
+     "d": 3.5,
+     "a": 3
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 2.2,
+     "d": 3.4,
+     "a": 3
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 2.2,
+     "d": 3.4,
+     "a": 3
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 2.34,
+     "d": 3.65,
+     "a": 3.3
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 2.3,
+     "d": 3.6,
+     "a": 3.2
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 2.22,
+     "d": 3.5,
+     "a": 3.02
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 2.25,
+     "d": 3.5,
+     "a": 3.2
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.73,
+     "under": 2.1
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.73,
+     "under": 2.1
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.71,
+     "under": 2.06
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.79,
+     "under": 2.2
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "over": 1.7142857142857144,
+     "under": 2.15
+    }
+   ]
+  },
+  {
+   "id": "401878733",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "kickoff": "2026-12-26T17:30Z",
+   "date": "26/12/2026 17:30",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 5.5,
+     "d": 4.5,
+     "a": 1.57
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 5.5,
+     "d": 4.5,
+     "a": 1.53
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 5.5,
+     "d": 4.33,
+     "a": 1.5
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 5.25,
+     "d": 4.5,
+     "a": 1.55
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 5.5,
+     "d": 4.4,
+     "a": 1.5
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 5.5,
+     "d": 4.33,
+     "a": 1.53
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 6.2,
+     "d": 4.6,
+     "a": 1.59
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 5.9,
+     "d": 4.5,
+     "a": 1.57
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 5.44,
+     "d": 4.42,
+     "a": 1.52
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 6.5,
+     "d": 5,
+     "a": 1.4545454545454546
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.57,
+     "under": 2.38
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.58,
+     "under": 2.4
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.55,
+     "under": 2.36
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.63,
+     "under": 2.5
+    }
+   ]
+  },
+  {
+   "id": "401878732",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "kickoff": "2026-12-26T20:00Z",
+   "date": "26/12/2026 20:00",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 3.9,
+     "d": 3.9,
+     "a": 1.85
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 3.75,
+     "d": 4,
+     "a": 1.83
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 3.7,
+     "d": 3.9,
+     "a": 1.83
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 3.75,
+     "d": 4,
+     "a": 1.85
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 3.8,
+     "d": 4,
+     "a": 1.8
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 3.8,
+     "d": 3.9,
+     "a": 1.8
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 4,
+     "d": 4.2,
+     "a": 1.92
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 3.9,
+     "d": 4.1,
+     "a": 1.88
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 3.72,
+     "d": 3.94,
+     "a": 1.84
+    },
+    {
+     "k": "DK",
+     "name": "DraftKings (ESPN)",
+     "h": 3.4,
+     "d": 3.85,
+     "a": 2.05
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.53,
+     "under": 2.5
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.54,
+     "under": 2.55
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.51,
+     "under": 2.48
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.59,
+     "under": 2.64
+    }
+   ]
+  },
+  {
+   "id": "champ",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "kickoff": null,
+   "date": "26/12/2026 12:30",
+   "x12": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "h": 3.25,
+     "d": 3.4,
+     "a": 2.15
+    },
+    {
+     "k": "BFD",
+     "name": "Betfair Sportsbook",
+     "h": 3.1,
+     "d": 3.4,
+     "a": 2.1
+    },
+    {
+     "k": "BV",
+     "name": "BetVictor",
+     "h": 3.13,
+     "d": 3.4,
+     "a": 2.1
+    },
+    {
+     "k": "BW",
+     "name": "Betway",
+     "h": 3.2,
+     "d": 3.5,
+     "a": 2.2
+    },
+    {
+     "k": "PP",
+     "name": "Pinnacle",
+     "h": 3.1,
+     "d": 3.5,
+     "a": 2.15
+    },
+    {
+     "k": "SKB",
+     "name": "Sky Bet",
+     "h": 3.1,
+     "d": 3.5,
+     "a": 2.15
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "h": 3.3,
+     "d": 3.65,
+     "a": 2.28
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "h": 3.25,
+     "d": 3.6,
+     "a": 2.22
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "h": 3.16,
+     "d": 3.46,
+     "a": 2.16
+    }
+   ],
+   "ou25": [
+    {
+     "k": "B365",
+     "name": "Bet365",
+     "over": 1.91,
+     "under": 1.91
+    },
+    {
+     "k": "Max",
+     "name": "Geriausias (Max)",
+     "over": 1.91,
+     "under": 1.95
+    },
+    {
+     "k": "Avg",
+     "name": "Vidurkis",
+     "over": 1.83,
+     "under": 1.91
+    },
+    {
+     "k": "BFE",
+     "name": "Betfair Exchange",
+     "over": 1.93,
+     "under": 1.99
+    }
+   ]
+  }
+ ]
+}
